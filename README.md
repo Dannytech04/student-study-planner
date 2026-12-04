@@ -44,3 +44,5 @@ flutter test
 ## 7. Known Limitations & Future Improvements
 - **Limitations:** Stores tasks, study logs, and preferences locally on a single device without cloud backup or multi-device sync.
 - **Future Improvements:** Add subject-specific exam filters, study streak tracking, and custom course management.
+
+**[Download Android APK (v1.0.0)](https://github.com/Dannytech04/student-study-planner/releases/latest)**
